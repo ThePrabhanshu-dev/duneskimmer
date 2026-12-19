@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1a5e"/>
+      <stop offset="0.62" stop-color="#ff7a45"/>
+      <stop offset="1" stop-color="#ffc15e"/>
+    </linearGradient>
+    <linearGradient id="dune" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a3b52"/>
+      <stop offset="1" stop-color="#2b1436"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#sky)"/>
+  <circle cx="32" cy="33" r="13" fill="#ffe8ae"/>
+  <path d="M0 46 C 14 34, 26 40, 36 46 C 46 51, 56 42, 64 38 L64 64 L0 64 Z" fill="url(#dune)"/>
+  <path d="M8 48 C 18 43, 28 45, 37 50 C 46 54, 55 49, 63 45" fill="none" stroke="#ffb627" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+</svg>
